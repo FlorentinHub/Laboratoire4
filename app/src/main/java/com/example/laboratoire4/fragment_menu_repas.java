@@ -32,7 +32,7 @@ public class fragment_menu_repas extends Fragment {
 
         listRepas = getArguments().getParcelableArrayList("listRepas");
         //Ajout de la liste de Repas au fragment
-        ArrayAdapter<Repas> adapter = new ArrayAdapter<Repas>(getContext(), android.R.layout.simple_list_item_1, listRepas);
+        ArrayAdapter<Repas> adapter = new ArrayAdapter<Repas>(getContext(), R.layout.item_repas, listRepas);
         adapter.setDropDownViewResource(android.R.layout.simple_list_item_1);
         lv_menuRepas.setAdapter(adapter);
 

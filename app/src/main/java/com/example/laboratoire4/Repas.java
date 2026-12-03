@@ -99,6 +99,6 @@ public class Repas implements Parcelable {
     public String toString(){
 
 
-        return this.getNom()+"   -   "+this.getPrix();
+        return this.getNom() + "  ·  " + String.format(java.util.Locale.CANADA_FRENCH, "%.2f $", this.getPrix());
     }
 }

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Illustration de pizza (vectorielle) -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="200dp"
+    android:viewportWidth="200"
+    android:viewportHeight="200">
+    <path android:fillColor="#E9A64B" android:pathData="M100,8a92,92 0,1 1,0 184a92,92 0,1 1,0 -184z" />
+    <path android:fillColor="#C8422E" android:pathData="M100,22a78,78 0,1 1,0 156a78,78 0,1 1,0 -156z" />
+    <path android:fillColor="#F6D67A" android:pathData="M100,30a70,70 0,1 1,0 140a70,70 0,1 1,0 -140z" />
+    <path android:fillColor="#B8322A" android:pathData="M70,58a13,13 0,1 1,0 26a13,13 0,1 1,0 -26z" />
+    <path android:fillColor="#B8322A" android:pathData="M128,52a13,13 0,1 1,0 26a13,13 0,1 1,0 -26z" />
+    <path android:fillColor="#B8322A" android:pathData="M100,90a13,13 0,1 1,0 26a13,13 0,1 1,0 -26z" />
+    <path android:fillColor="#B8322A" android:pathData="M60,112a13,13 0,1 1,0 26a13,13 0,1 1,0 -26z" />
+    <path android:fillColor="#B8322A" android:pathData="M136,110a13,13 0,1 1,0 26a13,13 0,1 1,0 -26z" />
+    <path android:fillColor="#B8322A" android:pathData="M98,138a12,12 0,1 1,0 24a12,12 0,1 1,0 -24z" />
+    <path android:fillColor="#3E8E41" android:pathData="M88,64l10,-6 4,10 -10,6z" />
+    <path android:fillColor="#3E8E41" android:pathData="M120,96l11,-3 1,11 -11,3z" />
+    <path android:fillColor="#3E8E41" android:pathData="M76,96l10,4 -4,10 -10,-4z" />
+    <path android:fillColor="#3E8E41" android:pathData="M118,140l9,-6 5,9 -9,6z" />
+    <path android:strokeColor="#E0B85A" android:strokeWidth="2" android:pathData="M100,30L100,170M30,100L170,100M50.5,50.5L149.5,149.5M149.5,50.5L50.5,149.5" />
+</vector>

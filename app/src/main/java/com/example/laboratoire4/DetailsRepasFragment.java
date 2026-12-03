@@ -33,7 +33,7 @@ public class DetailsRepasFragment extends Fragment {
                 tv_menuItemName.setText(repasChoisi.getNom().toString());
                 tv_menuCategorieName.setText(repasChoisi.getCategorie().toString());
                 tv_menuItemDescription.setText(repasChoisi.getDescription().toString());
-                tv_menuItemPrice.setText(String.valueOf(repasChoisi.getPrix())+" $");
+                tv_menuItemPrice.setText(String.format(java.util.Locale.CANADA_FRENCH, "%.2f $", repasChoisi.getPrix()));
             }
         });
         return vue;

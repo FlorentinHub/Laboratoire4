@@ -2,6 +2,13 @@
 <resources>
     <color name="black">#FF000000</color>
     <color name="white">#FFFFFFFF</color>
-    <color name="blue">#77C3FF</color>
+    <color name="blue">#FFE3D6</color>
     <color name="red">#FF0000</color>
+    <color name="brand">#C8422E</color>
+    <color name="brand_dark">#9C2F1F</color>
+    <color name="brand_soft">#FDEDE7</color>
+    <color name="cream">#FBF6EE</color>
+    <color name="ink">#2A1A14</color>
+    <color name="ink_muted">#7A6458</color>
+    <color name="basil">#3E8E41</color>
 </resources>
